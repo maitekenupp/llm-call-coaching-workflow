@@ -1,12 +1,37 @@
 {
   "call_id": "demo-001",
-  "transcript": "Rep: What prompted you to look for a new scheduling tool? Prospect: We spend every Friday reconciling shifts. Rep: I will send a demo link.",
+  "transcript": "Rep: What kind of support are you looking for? Caller: I'm looking into home support for a family member. Rep: How often would you need a visit? Caller: A few times a week. Rep: We can arrange a consultation to discuss visit options. I can send more information. Thanks for calling.",
   "model_response": {
     "call_type": "sales",
     "scores": {
-      "discovery": {"score": 2, "evidence": "What prompted you to look for a new scheduling tool?"},
-      "next_steps": {"score": 1, "evidence": "I will send a demo link."}
+      "greeting": {
+        "score": 0,
+        "evidence": ""
+      },
+      "discovery": {
+        "score": 5,
+        "evidence": "What kind of support are you looking for?"
+      },
+      "clarification": {
+        "score": 4,
+        "evidence": "How often would you need a visit?"
+      },
+      "solution_fit": {
+        "score": 4,
+        "evidence": "We can arrange a consultation to discuss visit options."
+      },
+      "next_steps": {
+        "score": 2,
+        "evidence": "I can send more information."
+      },
+      "closing": {
+        "score": 3,
+        "evidence": "Thanks for calling."
+      }
     },
-    "coaching_tip": "Agree on a date for the demo and confirm who should attend."
+    "bonus_evidence": {
+      "specific_problem": "I'm looking into home support for a family member."
+    },
+    "coaching_tip": "Introduce yourself and agree on a time for the follow-up consultation."
   }
 }
