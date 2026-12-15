@@ -1,0 +1,12 @@
+{
+  "call_id": "demo-001",
+  "transcript": "Rep: What prompted you to look for a new scheduling tool? Prospect: We spend every Friday reconciling shifts. Rep: I will send a demo link.",
+  "model_response": {
+    "call_type": "sales",
+    "scores": {
+      "discovery": {"score": 2, "evidence": "What prompted you to look for a new scheduling tool?"},
+      "next_steps": {"score": 1, "evidence": "I will send a demo link."}
+    },
+    "coaching_tip": "Agree on a date for the demo and confirm who should attend."
+  }
+}
